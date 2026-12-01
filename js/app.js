@@ -325,4 +325,35 @@
       }
     });
   });
+
+  // --- 9. Interactive 3D Tilt on Cards & Colorful Cursor Sparkles ---
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReducedMotion) {
+    document.querySelectorAll('.project-card, .skill-box, .contact-tile').forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(900px) rotateX(${(-y * 4.5).toFixed(2)}deg) rotateY(${(x * 4.5).toFixed(2)}deg) translateY(-6px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+
+    const sparkColors = ['#fecc33', '#ff8400', '#e2ff70', '#30a81d', '#536eff', '#ff3d7f'];
+    let lastSpark = 0;
+    document.addEventListener('mousemove', (e) => {
+      const now = performance.now();
+      if (now - lastSpark < 55) return;
+      lastSpark = now;
+      const dot = document.createElement('span');
+      dot.className = 'cursor-spark';
+      dot.style.left = `${e.clientX}px`;
+      dot.style.top = `${e.clientY}px`;
+      dot.style.background = sparkColors[Math.floor(Math.random() * sparkColors.length)];
+      document.body.appendChild(dot);
+      setTimeout(() => dot.remove(), 760);
+    }, { passive: true });
+  }
 })();
