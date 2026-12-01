@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nithish S — Resume (Java Full Stack &amp; AI Developer)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/resume.css" />
+</head>
+<body data-accent="sapphire">
+  <!-- Interactive Toolbar (hidden when printing / saving PDF) -->
+  <div class="resume-toolbar">
+    <a href="./index.html" class="tb-btn">← Portfolio</a>
+    <a href="./assets/Nithish_S_Resume.pdf" download="Nithish_S_Resume.pdf" class="tb-btn tb-btn-primary">Download PDF ⬇</a>
+    <button type="button" class="tb-btn" id="printResumeBtn">Print / Save PDF</button>
+    <div class="swatch-group" title="Switch Resume Accent Color">
+      <button type="button" class="swatch sapphire" data-accent="sapphire" aria-label="Sapphire Blue"></button>
+      <button type="button" class="swatch teal" data-accent="teal" aria-label="Deep Teal"></button>
+      <button type="button" class="swatch violet" data-accent="violet" aria-label="Electric Violet"></button>
+      <button type="button" class="swatch ember" data-accent="ember" aria-label="Ember Orange"></button>
+    </div>
+  </div>
+
+  <!-- Resume Sheet -->
+  <main class="resume-sheet">
+    <!-- Header -->
+    <header class="res-header">
+      <div>
+        <span class="res-role-pill">Java Full Stack &amp; AI Developer</span>
+        <h1 class="res-name">NITHISH S</h1>
+        <div class="res-contact-list">
+          <span>JP Nagar, Bangalore, Karnataka, India</span>
+          <span>+91-7305207509</span>
+          <a href="mailto:s.nithish9698@gmail.com">s.nithish9698@gmail.com</a>
+          <a href="https://www.linkedin.com/in/nithish079887/" target="_blank" rel="noopener noreferrer">linkedin.com/in/nithish079887/</a>
+          <a href="https://github.com/nithish7007" target="_blank" rel="noopener noreferrer">github.com/nithish7007</a>
+          <a href="https://nithish-portfolio-xi.vercel.app" target="_blank" rel="noopener noreferrer">nithish-portfolio-xi.vercel.app</a>
+        </div>
+      </div>
+
+      <div class="res-photo-box" id="resPhotoBox">
+        <img src="./assets/photo.jpg" alt="Nithish S photo" />
+      </div>
+    </header>
+
+    <!-- Body Grid -->
+    <div class="res-body">
+      <!-- Left Main Column -->
+      <div>
+        <section class="res-section">
+          <h2 class="res-heading">Career Objective &amp; Java Highlights</h2>
+          <p class="res-objective">
+            Motivated Computer Science graduate seeking an entry-level <strong>Java Full Stack Developer</strong>
+            role with a strong interest in Artificial Intelligence. Solid foundation in <strong>Core Java,
+            Spring Boot, REST APIs, OOP, DSA</strong>, and frontend development with <strong>React.js</strong>,
+            MySQL, and MongoDB—focused on building scalable, database-driven applications.
+          </p>
+        </section>
+
+        <section class="res-section">
+          <h2 class="res-heading">Internship Experience</h2>
+
+          <div class="res-project">
+            <div class="res-project-head">
+              <span class="res-project-title">Full Stack Development Intern — Cognifyz Technologies</span>
+              <span class="res-project-stack">JS · Node.js · MongoDB</span>
+            </div>
+            <ul class="res-list">
+              <li>Developed frontend and backend modules for web applications using JavaScript, Node.js, and MongoDB.</li>
+              <li>Collaborated with team members to implement, test, and improve application features while meeting project deadlines.</li>
+            </ul>
+          </div>
+
+          <div class="res-project">
+            <div class="res-project-head">
+              <span class="res-project-title">Android Developer Virtual Intern — AICTE–EduSkills</span>
+              <span class="res-project-stack">10 Weeks · Google for Developers</span>
+            </div>
+            <ul class="res-list">
+              <li>Completed a 10-week virtual internship focused on Android application development, core mobile concepts, and practical development tasks.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="res-section">
+          <h2 class="res-heading">
+            <span>Featured Projects &amp; Live Links</span>
+          </h2>
+
+          <!-- 1. ATS Resume Score Checker (Java Full Stack Lead) -->
+          <div class="res-project">
+            <div class="res-project-head">
+              <span class="res-project-title">ATS Resume Score Checker</span>
+              <span class="res-project-stack">Java · Spring Boot · REST APIs · NLP</span>
+            </div>
+            <div class="res-project-links">
+              <a href="https://ats-resume-checker-flax.vercel.app/" target="_blank" rel="noopener noreferrer">Live: ats-resume-checker-flax.vercel.app ↗</a>
+            </div>
+            <ul class="res-list">
+              <li>Developed an AI-powered resume analysis app in Java &amp; Spring Boot extracting PDF text and identifying relevant sections and skills via REST APIs.</li>
+              <li>Implemented Transformer-based semantic similarity scoring to compare resumes against job descriptions and generate match scores with feedback.</li>
+            </ul>
+          </div>
+
+          <!-- 2. Ember Store (Habitat) -->
+          <div class="res-project">
+            <div class="res-project-head">
+              <span class="res-project-title">Ember Store (Habitat)</span>
+              <span class="res-project-stack">React.js · Full Stack · Vercel</span>
+            </div>
+            <div class="res-project-links">
+              <a href="https://emdee-store.vercel.app/" target="_blank" rel="noopener noreferrer">Live: emdee-store.vercel.app ↗</a>
+              <a href="https://github.com/nithish7007/Habitat.git" target="_blank" rel="noopener noreferrer">GitHub: nithish7007/Habitat ↗</a>
+            </div>
+            <ul class="res-list">
+              <li>Designed and deployed a modern e-commerce storefront featuring responsive product showcases, interactive UI states, and smooth browsing flows.</li>
+            </ul>
+          </div>
+
+          <!-- 3. Jarvis Track App -->
+          <div class="res-project">
+            <div class="res-project-head">
+              <span class="res-project-title">Jarvis — Smart Track App</span>
+              <span class="res-project-stack">Activity &amp; Workflow Tracking</span>
+            </div>
+            <div class="res-project-links">
+              <a href="#" id="resumeJarvisLink">Add Jarvis App Link</a>
+              <button type="button" class="jarvis-edit-inline" id="editJarvisLinkBtn">✎ Set / Edit Link</button>
+            </div>
+            <ul class="res-list">
+              <li>Built a smart tracking application to monitor tasks, daily progress, and workflow milestones with interactive command-based updates.</li>
+            </ul>
+          </div>
+
+          <!-- 4. Hotel Bheema -->
+          <div class="res-project">
+            <div class="res-project-head">
+              <span class="res-project-title">Hotel Bheema</span>
+              <span class="res-project-stack">Java Full Stack · MERN Stack</span>
+            </div>
+            <div class="res-project-links">
+              <a href="https://hotelbheema.one.com" target="_blank" rel="noopener noreferrer">Live: hotelbheema.one.com ↗</a>
+            </div>
+            <ul class="res-list">
+              <li>Developed a responsive restaurant e-commerce and food-ordering platform combining Java Full Stack backend services and MERN workflows for 100+ customers/day.</li>
+            </ul>
+          </div>
+
+          <!-- 5. ScamShield -->
+          <div class="res-project">
+            <div class="res-project-head">
+              <span class="res-project-title">ScamShield</span>
+              <span class="res-project-stack">JavaScript · Node.js · MongoDB</span>
+            </div>
+            <div class="res-project-links">
+              <a href="https://scamshield.com" target="_blank" rel="noopener noreferrer">Live: ScamShield.com ↗</a>
+            </div>
+            <ul class="res-list">
+              <li>Built a cybersecurity web app to verify suspicious phone numbers, email addresses, and website URLs using Node.js and MongoDB for fraud awareness.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Sidebar Column -->
+      <aside>
+        <section class="res-section res-side-block">
+          <h2 class="res-heading">Education</h2>
+          <div class="edu-item">
+            <div class="edu-school">Sengunthar Engineering College</div>
+            <div style="font-size: 0.86rem;">B.E. in Computer Science &amp; Engineering</div>
+            <div class="edu-meta">2022 – 2026 · CGPA: 8.36</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-school">Government HSS, Kumalankuttai</div>
+            <div style="font-size: 0.86rem;">Higher Secondary Certificate (HSC), TN State Board</div>
+            <div class="edu-meta">2021 – 2022 · 70.83%</div>
+          </div>
+        </section>
+
+        <section class="res-section res-side-block">
+          <h2 class="res-heading">Technical Skills</h2>
+
+          <div class="skill-group-title">Languages</div>
+          <div class="res-tags">
+            <span class="res-tag">Java</span>
+            <span class="res-tag">C</span>
+            <span class="res-tag">JavaScript</span>
+            <span class="res-tag">Python</span>
+          </div>
+
+          <div class="skill-group-title">Frontend</div>
+          <div class="res-tags">
+            <span class="res-tag">React.js</span>
+            <span class="res-tag">HTML5</span>
+            <span class="res-tag">CSS3</span>
+          </div>
+
+          <div class="skill-group-title">Backend &amp; APIs</div>
+          <div class="res-tags">
+            <span class="res-tag">Spring Boot</span>
+            <span class="res-tag">Node.js</span>
+            <span class="res-tag">Express.js</span>
+            <span class="res-tag">REST APIs</span>
+          </div>
+
+          <div class="skill-group-title">Databases &amp; Tools</div>
+          <div class="res-tags">
+            <span class="res-tag">MySQL</span>
+            <span class="res-tag">MongoDB</span>
+            <span class="res-tag">Git</span>
+            <span class="res-tag">GitHub</span>
+          </div>
+
+          <div class="skill-group-title">CS Core &amp; AI</div>
+          <div class="res-tags">
+            <span class="res-tag">OOP</span>
+            <span class="res-tag">DSA</span>
+            <span class="res-tag">NLP / Transformers</span>
+          </div>
+        </section>
+
+        <section class="res-section res-side-block">
+          <h2 class="res-heading">Certifications</h2>
+          <ul class="res-list">
+            <li><strong>Full Stack Development — Udemy:</strong> Responsive frontend pages and backend service integration.</li>
+            <li><strong>Web Development Frameworks — Alphatech Academy:</strong> 5-day hands-on training with Git, GitHub &amp; GitHub Copilot.</li>
+          </ul>
+        </section>
+
+        <section class="res-section res-side-block">
+          <h2 class="res-heading">Personal Details</h2>
+          <p style="font-size: 0.86rem;"><strong>Date of Birth:</strong> 03/02/2005</p>
+          <p style="font-size: 0.86rem;"><strong>Languages:</strong> English, Tamil</p>
+          <p style="font-size: 0.86rem;"><strong>Location:</strong> Bangalore, India</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    (() => {
+      const JARVIS_KEY = 'nithish_jarvis_app_url';
+      const ACCENT_KEY = 'nithish_resume_accent';
+
+      // Accent Switcher
+      const savedAccent = localStorage.getItem(ACCENT_KEY) || 'sapphire';
+      document.body.setAttribute('data-accent', savedAccent);
+      document.querySelectorAll('.swatch').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const accent = btn.dataset.accent;
+          document.body.setAttribute('data-accent', accent);
+          localStorage.setItem(ACCENT_KEY, accent);
+        });
+      });
+
+      // Print / Save PDF
+      document.getElementById('printResumeBtn')?.addEventListener('click', () => window.print());
+      if (new URLSearchParams(window.location.search).get('print') === '1') {
+        setTimeout(() => window.print(), 450);
+      }
+
+      // Jarvis URL Sync
+      const jarvisLink = document.getElementById('resumeJarvisLink');
+      const editJarvisBtn = document.getElementById('editJarvisLinkBtn');
+
+      function renderJarvisLink() {
+        const url = localStorage.getItem(JARVIS_KEY);
+        if (!jarvisLink) return;
+        if (url) {
+          jarvisLink.href = url;
+          jarvisLink.textContent = `Live: ${url.replace(/^https?:\/\//, '')} ↗`;
+          jarvisLink.target = '_blank';
+          jarvisLink.rel = 'noopener noreferrer';
+        } else {
+          jarvisLink.href = '#';
+          jarvisLink.textContent = 'Jarvis App (Click Set Link to attach URL)';
+          jarvisLink.removeAttribute('target');
+        }
+      }
+
+      renderJarvisLink();
+
+      function promptJarvisUrl(e) {
+        if (e) e.preventDefault();
+        const current = localStorage.getItem(JARVIS_KEY) || 'https://';
+        const val = window.prompt('Paste your Jarvis App Live or GitHub URL:', current);
+        if (val && val.trim() && val.trim() !== 'https://') {
+          localStorage.setItem(JARVIS_KEY, val.trim());
+          renderJarvisLink();
+        }
+      }
+
+      editJarvisBtn?.addEventListener('click', promptJarvisUrl);
+      jarvisLink?.addEventListener('click', (e) => {
+        if (!localStorage.getItem(JARVIS_KEY)) {
+          promptJarvisUrl(e);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

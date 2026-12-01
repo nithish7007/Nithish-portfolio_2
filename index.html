@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nithish S — Java Full Stack &amp; AI Developer Portfolio</title>
+  <meta name="description" content="Animated interactive portfolio of Nithish S — Java Full Stack Developer, AI & MERN Builder featuring Ember Store (Habitat), Jarvis AI, ATS Resume Score Checker, Hotel Bheema, and ScamShield." />
+
+  <!-- Google Fonts matching the 3 Design Systems -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body data-theme="fusion">
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Sketchpad Grid + Ambient Animated Orbs -->
+  <div class="sketch-grid-bg" aria-hidden="true"></div>
+  <div class="ambient-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Floating Pill Navigation Bar (TWOMUCH.STUDIO + Flim Live Dot) -->
+  <div class="floating-nav-wrap">
+    <nav class="floating-nav" id="floatingNav" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand">
+        <img src="./assets/photo.jpg" alt="Nithish S logo" class="nav-logo-avatar" />
+        <span class="status-dot" title="Available for Java Full Stack Roles"></span>
+        <span>NITHISH.S</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button">Menu</button>
+        <a href="./resume.html" class="nav-resume-btn">Resume ↗</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ======================================================================
+       HERO STAGE
+       ====================================================================== -->
+  <header class="hero-stage" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badges">
+          <span class="hero-pill hero-pill-accent">
+            <img src="./assets/photo.jpg" alt="Nithish S avatar" class="hero-logo-avatar" />
+            <span class="status-dot"></span> Java Full Stack Developer · Bangalore
+          </span>
+          <span class="hero-pill">B.E. CSE · 2022–2026 · CGPA 8.36</span>
+        </div>
+
+        <h1 class="hero-wordmark">
+          <span class="kinetic-gradient-text">NITHISH S</span>
+        </h1>
+
+        <p class="hero-serif-sub">
+          Engineering scalable backends &amp; rich UIs as a
+          <span class="role-rotator" id="roleRotator">Java Full Stack Developer</span>
+        </p>
+
+        <div class="java-badges-orbit">
+          <span class="java-chip">☕ Core Java · OOP · DSA</span>
+          <span class="java-chip">🍃 Spring Boot · REST APIs</span>
+          <span class="java-chip">⚛ React.js · JavaScript</span>
+          <span class="java-chip">🗄 MySQL · MongoDB</span>
+        </div>
+
+        <p class="hero-description">
+          Computer Science graduate focused on <strong>Java &amp; Spring Boot Full Stack Engineering</strong>
+          with hands-on experience building RESTful backends, React/MERN storefronts, tracking &amp; AI tools like
+          <strong>Jarvis</strong> and <strong>ATS Resume Score Checker</strong>, plus
+          <strong>Ember Store (Habitat)</strong>, <strong>Hotel Bheema</strong>, and <strong>ScamShield</strong>.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#projects" class="btn btn-lime">Explore 5 Projects ↓</a>
+          <a href="./assets/Nithish_S_Resume.pdf" download="Nithish_S_Resume.pdf" class="btn btn-teal">Download Resume PDF ⬇</a>
+          <a href="./resume.html" class="btn btn-violet">Interactive Resume ↗</a>
+          <a href="#contact" class="btn btn-outline-light">Let's Build Together</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <div class="stat-val">8.36</div>
+            <div class="stat-lbl">B.E. CGPA</div>
+          </div>
+          <div class="stat-chip">
+            <div class="stat-val">5+</div>
+            <div class="stat-lbl">Featured Apps</div>
+          </div>
+          <div class="stat-chip">
+            <div class="stat-val">2</div>
+            <div class="stat-lbl">Internships</div>
+          </div>
+          <div class="stat-chip">
+            <div class="stat-val">100+</div>
+            <div class="stat-lbl">Daily Orders</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Polaroid / Gallery Photo Frame -->
+      <div class="hero-photo-col">
+        <div class="photo-frame-card">
+          <span class="photo-sticker">JP NAGAR · BLR</span>
+          <div class="photo-viewport">
+            <img src="./assets/photo.jpg" class="profile-img" alt="Nithish S portrait photo" />
+          </div>
+          <div class="photo-caption-bar">
+            <span class="mono-eyebrow" style="font-size: 11px;">NITHISH S · JAVA FULL STACK</span>
+            <span class="status-dot" title="Online"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Kinetic Marquee -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item"><span class="marquee-dot"></span> EMBER STORE (HABITAT)</span>
+      <span class="marquee-item"><span class="marquee-dot ember"></span> JARVIS SMART TRACK APP</span>
+      <span class="marquee-item"><span class="marquee-dot violet"></span> ATS RESUME SCORE CHECKER</span>
+      <span class="marquee-item"><span class="marquee-dot yellow"></span> HOTEL BHEEMA JAVA FULL STACK</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> SCAMSHIELD SECURITY</span>
+      <span class="marquee-item"><span class="marquee-dot ember"></span> JAVA · SPRING BOOT · REACT · NODE</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee-item"><span class="marquee-dot"></span> EMBER STORE (HABITAT)</span>
+      <span class="marquee-item"><span class="marquee-dot ember"></span> JARVIS SMART TRACK APP</span>
+      <span class="marquee-item"><span class="marquee-dot violet"></span> ATS RESUME SCORE CHECKER</span>
+      <span class="marquee-item"><span class="marquee-dot yellow"></span> HOTEL BHEEMA JAVA FULL STACK</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> SCAMSHIELD SECURITY</span>
+      <span class="marquee-item"><span class="marquee-dot ember"></span> JAVA · SPRING BOOT · REACT · NODE</span>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       PROJECTS SHOWCASE
+       ====================================================================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-eyebrow">01 // CURATED WORK &amp; LIVE BUILDS</span>
+          <h2 class="section-title">
+            Selected <span class="marker-highlight">Projects</span> &amp; Apps
+          </h2>
+        </div>
+        <p class="section-sub">
+          Filter or search across all 5 applications — from full-stack e-commerce and AI assistants
+          to NLP resume scoring and fraud detection.
+        </p>
+      </div>
+
+      <!-- Flim-inspired Pill Search & Category Filters -->
+      <div class="search-filter-bar reveal">
+        <div class="search-input-wrap">
+          <span class="mono-eyebrow" style="opacity: 0.65;">SEARCH /</span>
+          <input
+            type="text"
+            id="projectSearch"
+            class="search-input"
+            placeholder="SEARCH PROJECTS, JAVA, REACT, JARVIS, EMBER..."
+            aria-label="Search projects"
+          />
+        </div>
+        <div class="filter-pills">
+          <button class="filter-pill active" data-filter="all" type="button">All (5)</button>
+          <button class="filter-pill" data-filter="java" type="button">Java / Spring</button>
+          <button class="filter-pill" data-filter="ecommerce" type="button">E-Commerce</button>
+          <button class="filter-pill" data-filter="ai" type="button">AI / NLP</button>
+          <button class="filter-pill" data-filter="fullstack" type="button">Full Stack</button>
+          <button class="filter-pill" data-filter="security" type="button">Security</button>
+        </div>
+      </div>
+
+      <!-- Gallery Cards Grid -->
+      <div class="projects-grid">
+        <!-- 01: EMBER STORE (HABITAT) -->
+        <article class="project-card featured wall-peach reveal" data-category="ecommerce fullstack">
+          <div>
+            <div class="project-top-meta">
+              <span class="index-badge">01 / FEATURED</span>
+              <span class="project-category">E-Commerce · Full Stack</span>
+            </div>
+            <h3 class="project-title">Ember Store (Habitat)</h3>
+            <p class="project-desc">
+              A modern, conversion-focused online storefront featuring dynamic product discovery,
+              responsive catalog layouts, cart workflows, and smooth interactive transitions deployed live on Vercel.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Full Stack</span>
+              <span class="tech-tag">Vercel</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://emdee-store.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+                Live Store ↗
+              </a>
+              <a href="https://github.com/nithish7007/Habitat.git" target="_blank" rel="noopener noreferrer" class="ghost-link">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="project-visual-box visual-ember">
+            <span class="mono-eyebrow" style="color: var(--highlight-yellow);">EMBER STORE // LIVE DEPLOYMENT</span>
+            <div>
+              <p style="font-family: var(--font-display); font-size: 1.65rem; font-weight: 700; line-height: 1.1; margin-bottom: 8px;">
+                emdee-store.vercel.app
+              </p>
+              <p style="font-family: var(--font-mono); font-size: 11px; opacity: 0.85;">
+                REPO: github.com/nithish7007/Habitat.git
+              </p>
+            </div>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+              <span class="hero-pill hero-pill-accent">LIVE ON VERCEL</span>
+              <span class="hero-pill" style="color: #fff;">RESPONSIVE UI</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02: JARVIS TRACK APP -->
+        <article class="project-card featured wall-lavender reveal" id="jarvis-card" data-category="ai fullstack">
+          <div>
+            <div class="project-top-meta">
+              <span class="index-badge">02 / FEATURED</span>
+              <span class="project-category">Track App · AI Workflow</span>
+            </div>
+            <h3 class="project-title">Jarvis — Smart Track App</h3>
+            <p class="project-desc">
+              Intelligent tracking application built to monitor tasks, daily progress, and workflow milestones
+              with quick command-driven updates and a clean, responsive dashboard.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Activity Tracking</span>
+              <span class="tech-tag">Workflow Monitor</span>
+              <span class="tech-tag">Smart Commands</span>
+              <span class="tech-tag">Web App</span>
+            </div>
+            <div class="project-actions">
+              <a href="#jarvis-card" id="jarvisLiveLink" class="btn btn-violet">
+                Add Jarvis Link +
+              </a>
+              <button type="button" id="setJarvisLinkBtn" class="ghost-link" style="border: none; background: transparent; cursor: pointer;">
+                Edit Jarvis URL ✎
+              </button>
+            </div>
+          </div>
+
+          <div class="project-visual-box visual-jarvis">
+            <div style="display: flex; align-items: center; gap: 14px;">
+              <div class="jarvis-orb"></div>
+              <div>
+                <span class="mono-eyebrow" style="color: var(--voltage-lime);">JARVIS TRACKER PREVIEW</span>
+                <p style="font-size: 12px; opacity: 0.8;">Type "track", "projects", "skills", or "resume"</p>
+              </div>
+            </div>
+            <div class="jarvis-controls">
+              <input type="text" id="jarvisCmdInput" class="jarvis-input" placeholder="Track or query Jarvis..." />
+              <button type="button" id="jarvisRunBtn" class="btn btn-lime" style="padding: 8px 14px;">Run</button>
+            </div>
+            <div class="jarvis-output" id="jarvisOutput">&gt; Jarvis Tracker online. Ready to track...</div>
+          </div>
+        </article>
+
+        <!-- 03: ATS RESUME SCORE CHECKER -->
+        <article class="project-card wall-mint reveal" data-category="java ai fullstack">
+          <div>
+            <div class="project-top-meta">
+              <span class="index-badge">03</span>
+              <span class="project-category">Java · Spring Boot · AI / NLP</span>
+            </div>
+            <h3 class="project-title">ATS Resume Score Checker</h3>
+            <p class="project-desc">
+              AI-powered application built with Java, Spring Boot REST APIs, and NLP that extracts PDF
+              resume text, detects skills, and computes semantic similarity match scores against job descriptions.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">Python / NLP</span>
+              <span class="tech-tag">Transformers</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://ats-resume-checker-flax.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-teal">
+              Visit Live App ↗
+            </a>
+            <span class="mono-eyebrow" style="font-size: 11px;">ats-resume-checker-flax.vercel.app</span>
+          </div>
+        </article>
+
+        <!-- 04: HOTEL BHEEMA -->
+        <article class="project-card wall-yellow reveal" data-category="java ecommerce fullstack">
+          <div>
+            <div class="project-top-meta">
+              <span class="index-badge">04</span>
+              <span class="project-category">Java Full Stack · MERN · Ordering</span>
+            </div>
+            <h3 class="project-title">Hotel Bheema</h3>
+            <p class="project-desc">
+              Full-stack restaurant e-commerce and food-ordering website combining Java Full Stack backend
+              architecture and MERN workflows to handle menus and ordering for 100+ customers per day.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Java Full Stack</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB / MySQL</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://hotelbheema.one.com" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+              Visit App ↗
+            </a>
+            <span class="mono-eyebrow" style="font-size: 11px;">hotelbheema.one.com</span>
+          </div>
+        </article>
+
+        <!-- 05: SCAMSHIELD -->
+        <article class="project-card wall-blue reveal" style="grid-column: span 12;" data-category="security fullstack">
+          <div>
+            <div class="project-top-meta">
+              <span class="index-badge">05</span>
+              <span class="project-category">Cybersecurity · Fraud Prevention</span>
+            </div>
+            <h3 class="project-title">ScamShield — Suspicious Link &amp; Fraud Verifier</h3>
+            <p class="project-desc">
+              Cybersecurity-focused web application built to verify suspicious phone numbers,
+              email addresses, and website URLs—backed by Node.js and MongoDB to help users detect online scams early.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Fraud Detection</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="https://scamshield.com" target="_blank" rel="noopener noreferrer" class="btn btn-violet">
+              Visit App ↗
+            </a>
+            <span class="mono-eyebrow" style="font-size: 11px;">ScamShield.com</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- TWOMUCH.STUDIO Numbered Index Archive -->
+      <div class="reveal">
+        <div style="margin-bottom: 14px;">
+          <span class="mono-eyebrow">QUICK PROJECT INDEX // HOVER TO HIGHLIGHT</span>
+        </div>
+        <div class="index-list-card">
+          <a href="https://emdee-store.vercel.app/" target="_blank" rel="noopener noreferrer" class="index-row" data-category="ecommerce fullstack">
+            <span class="index-num">01</span>
+            <span class="index-name">Ember Store (Habitat)</span>
+            <span class="index-stack">React · E-Commerce · GitHub Habitat</span>
+            <span class="index-arrow">emdee-store.vercel.app ↗</span>
+          </a>
+          <a href="#jarvis-card" class="index-row" data-category="ai fullstack">
+            <span class="index-num">02</span>
+            <span class="index-name">Jarvis — Smart Track App</span>
+            <span class="index-stack">Activity &amp; Workflow Tracking App</span>
+            <span class="index-arrow">Interactive Demo ↑</span>
+          </a>
+          <a href="https://ats-resume-checker-flax.vercel.app/" target="_blank" rel="noopener noreferrer" class="index-row" data-category="java ai fullstack">
+            <span class="index-num">03</span>
+            <span class="index-name">ATS Resume Score Checker</span>
+            <span class="index-stack">Java · Spring Boot · REST APIs · NLP / Transformers</span>
+            <span class="index-arrow">ats-resume-checker-flax.vercel.app ↗</span>
+          </a>
+          <a href="https://hotelbheema.one.com" target="_blank" rel="noopener noreferrer" class="index-row" data-category="java ecommerce fullstack">
+            <span class="index-num">04</span>
+            <span class="index-name">Hotel Bheema</span>
+            <span class="index-stack">Java Full Stack · MERN · 100+ Daily Orders</span>
+            <span class="index-arrow">hotelbheema.one.com ↗</span>
+          </a>
+          <a href="https://scamshield.com" target="_blank" rel="noopener noreferrer" class="index-row" data-category="security fullstack">
+            <span class="index-num">05</span>
+            <span class="index-name">ScamShield</span>
+            <span class="index-stack">JavaScript · Node.js · MongoDB · Security</span>
+            <span class="index-arrow">ScamShield.com ↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       TECHNICAL SKILLS
+       ====================================================================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-eyebrow">02 // ENGINEERING TOOLKIT</span>
+          <h2 class="section-title">
+            Skills &amp; <span class="lime-highlight">Tech Stack</span>
+          </h2>
+        </div>
+        <p class="section-sub">
+          Strong foundation in Java backend development, modern React frontends, databases, and applied AI/NLP workflows.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box reveal">
+          <div class="skill-box-head">
+            <h3>Java &amp; Spring Boot Core</h3>
+            <span class="skill-color-dot" style="background: var(--ember);"></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Core Java</span>
+            <span class="skill-pill">Spring Boot</span>
+            <span class="skill-pill">RESTful APIs</span>
+            <span class="skill-pill">OOP</span>
+            <span class="skill-pill">DSA</span>
+            <span class="skill-pill">C</span>
+            <span class="skill-pill">Python / Flask</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal">
+          <div class="skill-box-head">
+            <h3>Full Stack Web &amp; UI</h3>
+            <span class="skill-color-dot" style="background: var(--electric-violet);"></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">React.js</span>
+            <span class="skill-pill">JavaScript (ES6+)</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">HTML5 &amp; CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal">
+          <div class="skill-box-head">
+            <h3>Databases, Tools &amp; AI</h3>
+            <span class="skill-color-dot" style="background: var(--signal-green);"></span>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+            <span class="skill-pill">NLP / Transformers</span>
+            <span class="skill-pill">Responsive UI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       EXPERIENCE, EDUCATION & CERTIFICATIONS
+       ====================================================================== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-eyebrow">03 // JOURNEY &amp; CREDENTIALS</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+      </div>
+
+      <div class="timeline-grid">
+        <!-- Internships & Certifications -->
+        <div class="timeline-card reveal">
+          <span class="mono-eyebrow" style="margin-bottom: 12px;">INTERNSHIPS &amp; CERTIFICATIONS</span>
+
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span>Full Stack Development Intern</span>
+              <span>Cognifyz Technologies</span>
+            </div>
+            <h4>Frontend &amp; Backend Module Engineering</h4>
+            <ul>
+              <li>Developed frontend and backend web application modules using JavaScript, Node.js, and MongoDB.</li>
+              <li>Collaborated with engineering teammates to implement, test, and refine features on schedule.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span>Android Developer Virtual Intern</span>
+              <span>AICTE – EduSkills</span>
+            </div>
+            <h4>10-Week Mobile Development Program</h4>
+            <ul>
+              <li>Completed a 10-week virtual internship supported by Google for Developers covering core Android concepts and hands-on app tasks.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span>Certifications</span>
+              <span>Udemy · Alphatech Academy</span>
+            </div>
+            <h4>Continuous Technical Training</h4>
+            <ul>
+              <li><strong>Udemy:</strong> Full Stack Development — responsive UI &amp; backend integration.</li>
+              <li><strong>Alphatech Academy:</strong> Web Development Frameworks — Git, GitHub &amp; GitHub Copilot workflows.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education & Personal Profile -->
+        <div class="timeline-card reveal">
+          <span class="mono-eyebrow" style="margin-bottom: 12px;">ACADEMIC BACKGROUND</span>
+
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span>2022 – 2026</span>
+              <span>CGPA: 8.36</span>
+            </div>
+            <h4>Sengunthar Engineering College</h4>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+              Bachelor of Engineering in Computer Science and Engineering (B.E. CSE)
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span>2021 – 2022</span>
+              <span>70.83%</span>
+            </div>
+            <h4>Government HSS, Kumalankuttai</h4>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+              Higher Secondary Certificate (HSC), Tamil Nadu State Board
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span>Location &amp; Languages</span>
+              <span>DOB: 03/02/2005</span>
+            </div>
+            <h4>JP Nagar, Bangalore, Karnataka</h4>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+              Languages: English, Tamil · Previous Portfolio:
+              <a href="https://nithish-portfolio-xi.vercel.app" target="_blank" rel="noopener noreferrer" style="color: var(--electric-violet);">
+                nithish-portfolio-xi.vercel.app
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       INTERACTIVE RESUME BANNER
+       ====================================================================== -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="resume-banner reveal">
+        <div style="position: relative; z-index: 2;">
+          <span class="mono-eyebrow" style="color: var(--voltage-lime); margin-bottom: 12px;">
+            04 // DESIGNED &amp; ATS-OPTIMIZED CV
+          </span>
+          <h2 class="section-title" style="color: #fff; margin-bottom: 14px;">
+            Ready to view or print the updated Resume?
+          </h2>
+          <p style="opacity: 0.85; max-width: 540px; margin-bottom: 24px;">
+            Includes your updated CGPA (8.36), Java &amp; MERN stack, internships, certifications,
+            and direct clickable links for <strong>Ember Store (Habitat)</strong>, <strong>Jarvis</strong>,
+            <strong>ATS Resume Score Checker</strong>, <strong>Hotel Bheema</strong>, and <strong>ScamShield</strong>.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="./assets/Nithish_S_Resume.pdf" download="Nithish_S_Resume.pdf" class="btn btn-lime">Download Resume PDF ⬇</a>
+            <a href="./resume.html" class="btn btn-violet">Open Attractive Resume ↗</a>
+            <a href="./resume.html?print=1" class="btn btn-outline-light">Print / Save as PDF</a>
+          </div>
+        </div>
+
+        <div class="resume-mini-sheet">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+            <strong style="font-family: var(--font-display); font-size: 1.15rem;">NITHISH S</strong>
+            <span class="hero-pill hero-pill-accent" style="font-size: 10px;">CGPA 8.36</span>
+          </div>
+          <p style="font-family: var(--font-mono); font-size: 11px; color: #4b5563; margin-bottom: 10px;">
+            Java Full Stack · AI · MERN · Bangalore
+          </p>
+          <div style="border-top: 1px solid #e5e7eb; padding-top: 10px; font-size: 12px; display: grid; gap: 5px;">
+            <span>01. ATS Resume Score Checker (ats-resume-checker-flax.vercel.app)</span>
+            <span>02. Ember Store (emdee-store.vercel.app)</span>
+            <span>03. Jarvis — Smart Track App</span>
+            <span>04. Hotel Bheema (Java Full Stack · MERN)</span>
+            <span>05. ScamShield</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       CONTACT ("LET'S BUILD SOMETHING TOGETHER") & FOOTER
+       ====================================================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="mono-eyebrow">05 // LET'S CONNECT &amp; COLLABORATE</span>
+          <h2 class="section-title">
+            Let's <span class="marker-highlight">Build Something</span> Together
+          </h2>
+        </div>
+        <p class="section-sub">
+          Have a Java Full Stack role, project idea, or collaboration? Send a message straight to my email ID.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <button type="button" class="contact-tile reveal" data-copy="s.nithish9698@gmail.com" style="text-align: left; cursor: pointer;">
+          <span class="mono-eyebrow">EMAIL (CLICK TO COPY)</span>
+          <strong style="font-size: 1rem; word-break: break-all;">s.nithish9698@gmail.com</strong>
+        </button>
+
+        <button type="button" class="contact-tile reveal" data-copy="+91-7305207509" style="text-align: left; cursor: pointer;">
+          <span class="mono-eyebrow">PHONE (CLICK TO COPY)</span>
+          <strong style="font-size: 1rem;">+91-7305207509</strong>
+        </button>
+
+        <a href="https://github.com/nithish7007" target="_blank" rel="noopener noreferrer" class="contact-tile reveal">
+          <span class="mono-eyebrow">GITHUB</span>
+          <strong style="font-size: 1rem;">github.com/nithish7007 ↗</strong>
+        </a>
+
+        <a href="https://www.linkedin.com/in/nithish079887/" target="_blank" rel="noopener noreferrer" class="contact-tile reveal">
+          <span class="mono-eyebrow">LINKEDIN</span>
+          <strong style="font-size: 1rem;">in/nithish079887 ↗</strong>
+        </a>
+      </div>
+
+      <!-- Direct Message Form -> Delivered to s.nithish9698@gmail.com -->
+      <div class="contact-build-grid">
+        <div class="contact-form-card reveal">
+          <span class="mono-eyebrow" style="margin-bottom: 14px;">SEND A DIRECT MESSAGE</span>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label class="form-label" for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" class="form-input" placeholder="Enter your name" required />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="senderAddress">Your Email / Address</label>
+                <input type="text" id="senderAddress" name="address" class="form-input" placeholder="Email or City / Address" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="senderMessage">Your Message</label>
+              <textarea id="senderMessage" name="message" class="form-textarea" placeholder="Tell me about your Java Full Stack opportunity or project..." required></textarea>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+              <button type="submit" class="btn btn-lime">Send Message to Email ↗</button>
+              <span class="form-status" id="formStatus">Delivers directly to s.nithish9698@gmail.com</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-express-panel reveal">
+          <div style="position: relative; z-index: 2;">
+            <span class="mono-eyebrow" style="color: var(--voltage-lime); margin-bottom: 10px;">AVAILABLE FOR HIRE</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.9rem; line-height: 1.2; margin-bottom: 12px;">
+              Java Full Stack &amp; AI Engineering
+            </h3>
+            <p style="opacity: 0.85; font-size: 0.95rem;">
+              Based in JP Nagar, Bangalore. Ready to contribute to backend Spring Boot APIs,
+              React/MERN web platforms, and intelligent tracking &amp; NLP applications.
+            </p>
+          </div>
+          <div style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 10px;">
+            <a href="./resume.html" class="btn btn-violet">View Resume ↗</a>
+            <a href="mailto:s.nithish9698@gmail.com" class="btn btn-outline-light">Email Directly</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-block">
+    <div class="container footer-flex">
+      <div>
+        <strong style="font-family: var(--font-display); font-size: 1.4rem;">NITHISH S</strong>
+        <p style="font-family: var(--font-mono); font-size: 11px; opacity: 0.72; margin-top: 4px;">
+          BUILT WITH FLIM + LETTER + TWOMUCH.STUDIO DESIGN TOKENS
+        </p>
+      </div>
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <a href="https://emdee-store.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-lime" style="padding: 9px 16px;">Ember Store ↗</a>
+        <a href="./resume.html" class="btn btn-violet" style="padding: 9px 16px;">View Resume ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating 3-Demo Style Switcher Dock -->
+  <div class="theme-dock" role="group" aria-label="Design Style Switcher">
+    <span class="theme-dock-label">STYLE DEMO:</span>
+    <button type="button" class="theme-btn active" data-set-theme="fusion">Fusion</button>
+    <button type="button" class="theme-btn" data-set-theme="flim">Flim</button>
+    <button type="button" class="theme-btn" data-set-theme="letter">Letter</button>
+    <button type="button" class="theme-btn" data-set-theme="twomuch">Twomuch</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

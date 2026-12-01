@@ -1,0 +1,5 @@
+# Ignore installers and OS/editor files
+*.exe
+Thumbs.db
+.DS_Store
+node_modules/
