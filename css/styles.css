@@ -230,14 +230,27 @@ body {
   100% { opacity: 0; transform: translate(-50%, -120%) scale(0.1); }
 }
 
+/* Full-Screen Interactive Colorful Particle Canvas */
+.bg-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.72;
+}
+
 /* Scroll Progress Bar */
 .scroll-progress {
   position: fixed;
   top: 0;
   left: 0;
-  height: 3px;
+  height: 4px;
   width: 0%;
-  background: linear-gradient(90deg, var(--voltage-lime), var(--highlight-yellow), var(--ember), var(--electric-violet), var(--deep-teal));
+  background: linear-gradient(90deg, #ff3d7f, var(--ember), var(--highlight-yellow), var(--voltage-lime), var(--signal-green), var(--electric-violet));
+  background-size: 200% auto;
+  animation: rainbowFlow 4s linear infinite;
   z-index: 1200;
   transition: width 0.08s linear;
 }
@@ -505,16 +518,29 @@ body {
   border-bottom: 1px solid var(--border-line);
 }
 
-/* Subtle dark-grid overlay when hero is dark */
+body[data-theme="fusion"] .hero-stage {
+  background: linear-gradient(125deg, #16132b 0%, #1c1b47 32%, #133b5c 66%, #13403c 100%);
+  background-size: 240% 240%;
+  animation: heroAuroraShift 14s ease infinite;
+}
+
+@keyframes heroAuroraShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Vibrant multi-color radial glow overlay when hero is dark */
 body[data-theme="fusion"] .hero-stage::before,
 body[data-theme="letter"] .hero-stage::before {
   content: '';
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(circle at 18% 24%, rgba(83, 110, 255, 0.24), transparent 45%),
-    radial-gradient(circle at 82% 20%, rgba(255, 132, 0, 0.18), transparent 42%),
-    radial-gradient(circle at 60% 85%, rgba(24, 111, 100, 0.26), transparent 45%);
+    radial-gradient(circle at 16% 24%, rgba(255, 61, 127, 0.28), transparent 44%),
+    radial-gradient(circle at 84% 18%, rgba(255, 132, 0, 0.28), transparent 42%),
+    radial-gradient(circle at 52% 86%, rgba(83, 110, 255, 0.34), transparent 46%),
+    radial-gradient(circle at 88% 80%, rgba(48, 168, 29, 0.24), transparent 40%);
   pointer-events: none;
 }
 
@@ -649,57 +675,44 @@ body[data-theme="twomuch"] .role-rotator {
   border-radius: var(--btn-radius);
   border: 1px solid transparent;
   cursor: pointer;
-  transition: transform 0.25s var(--ease-spring), background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  background-size: 200% auto;
+  transition: transform 0.28s var(--ease-spring), background-position 0.4s ease, filter 0.25s ease;
 }
 
 .btn:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px) scale(1.03);
+  background-position: right center;
+  filter: brightness(1.06);
 }
 
 .btn-lime {
-  background: var(--voltage-lime);
+  background-image: linear-gradient(90deg, var(--voltage-lime), var(--highlight-yellow), var(--voltage-lime));
   color: var(--obsidian);
 }
 
-.btn-lime:hover {
-  background: var(--highlight-yellow);
-}
-
 .btn-teal {
-  background: var(--deep-teal);
+  background-image: linear-gradient(90deg, var(--deep-teal), var(--signal-green), var(--deep-teal));
   color: var(--paper);
-}
-
-.btn-teal:hover {
-  background: #145c53;
 }
 
 .btn-violet {
-  background: var(--electric-violet);
+  background-image: linear-gradient(90deg, var(--electric-violet), #ff3d7f, var(--royal-violet));
   color: var(--paper);
 }
 
-.btn-violet:hover {
-  background: var(--royal-violet);
-}
-
 .btn-outline-light {
-  background: transparent;
+  background: rgba(255, 255, 255, 0.06);
   color: var(--text-hero);
   border-color: currentColor;
 }
 
 .btn-outline-light:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.16);
 }
 
 .btn-dark {
-  background: var(--ink);
+  background-image: linear-gradient(90deg, var(--ink), var(--sapphire-blue), var(--electric-violet));
   color: var(--paper);
-}
-
-.btn-dark:hover {
-  background: var(--sapphire-blue);
 }
 
 /* Quick Stats Strip */
@@ -712,11 +725,16 @@ body[data-theme="twomuch"] .role-rotator {
 
 .stat-chip {
   padding: 12px 14px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
   transition: transform 0.3s var(--ease-spring), border-color 0.3s ease;
 }
+
+.stat-chip:nth-child(1) { border-bottom: 3px solid var(--voltage-lime); }
+.stat-chip:nth-child(2) { border-bottom: 3px solid var(--ember); }
+.stat-chip:nth-child(3) { border-bottom: 3px solid #ff3d7f; }
+.stat-chip:nth-child(4) { border-bottom: 3px solid var(--electric-violet); }
 
 body[data-theme="flim"] .stat-chip,
 body[data-theme="twomuch"] .stat-chip {
@@ -1319,15 +1337,21 @@ body[data-theme="flim"] .section-title {
   padding: 6px 12px;
   border-radius: 9999px;
   background: var(--bg-elevated);
-  border: 1px solid var(--border-line);
+  border: 1.5px solid var(--border-line);
   transition: background 0.22s ease, color 0.22s ease, transform 0.22s var(--ease-spring);
 }
 
+.skill-pill:nth-child(5n+1) { border-color: rgba(255, 132, 0, 0.45); }
+.skill-pill:nth-child(5n+2) { border-color: rgba(83, 110, 255, 0.45); }
+.skill-pill:nth-child(5n+3) { border-color: rgba(48, 168, 29, 0.45); }
+.skill-pill:nth-child(5n+4) { border-color: rgba(254, 204, 51, 0.65); }
+.skill-pill:nth-child(5n+5) { border-color: rgba(255, 61, 127, 0.45); }
+
 .skill-pill:hover {
-  background: linear-gradient(90deg, var(--voltage-lime), var(--highlight-yellow));
+  background: linear-gradient(90deg, var(--voltage-lime), var(--highlight-yellow), #ff8400);
   color: var(--obsidian);
   border-color: transparent;
-  transform: translateY(-2px) scale(1.08);
+  transform: translateY(-3px) scale(1.09);
 }
 
 /* Experience & Education Split */
@@ -1339,9 +1363,19 @@ body[data-theme="flim"] .section-title {
 
 .timeline-card {
   background: var(--bg-surface);
-  border: 1px solid var(--border-line);
+  border: 1.5px solid var(--border-line);
+  border-top: 4px solid var(--electric-violet);
   border-radius: var(--card-radius);
   padding: 28px;
+  transition: transform 0.35s var(--ease-spring);
+}
+
+.timeline-card:nth-child(2) {
+  border-top-color: var(--ember);
+}
+
+.timeline-card:hover {
+  transform: translateY(-4px);
 }
 
 .timeline-item {
@@ -1382,7 +1416,9 @@ body[data-theme="flim"] .section-title {
    RESUME SPOTLIGHT BANNER
    ========================================================================== */
 .resume-banner {
-  background: var(--vault-ink);
+  background: linear-gradient(135deg, #191b1f 0%, #2b1d54 48%, #154ea5 100%);
+  background-size: 200% 200%;
+  animation: heroAuroraShift 12s ease infinite;
   color: var(--paper);
   border-radius: 24px;
   padding: 48px;
@@ -1392,6 +1428,7 @@ body[data-theme="flim"] .section-title {
   align-items: center;
   position: relative;
   overflow: hidden;
+  border: 2px solid rgba(226, 255, 112, 0.35);
 }
 
 .resume-banner::after {

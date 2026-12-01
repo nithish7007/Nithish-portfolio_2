@@ -355,5 +355,98 @@
       document.body.appendChild(dot);
       setTimeout(() => dot.remove(), 760);
     }, { passive: true });
+
+    // --- 10. Animated Colorful Particle Constellation Canvas ---
+    const canvas = document.getElementById('bgCanvas');
+    if (canvas) {
+      const ctx = canvas.getContext('2d');
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+      const pointer = { x: -9999, y: -9999 };
+      const palette = ['#fecc33', '#ff8400', '#e2ff70', '#30a81d', '#536eff', '#ff3d7f', '#00e5ff'];
+      const count = Math.min(48, Math.max(22, Math.floor(w / 32)));
+      const particles = Array.from({ length: count }, (_, idx) => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.75,
+        vy: (Math.random() - 0.5) * 0.75,
+        r: 2.2 + Math.random() * 2.8,
+        color: palette[idx % palette.length]
+      }));
+
+      window.addEventListener('resize', () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        pointer.x = e.clientX;
+        pointer.y = e.clientY;
+      }, { passive: true });
+
+      function tickParticles() {
+        ctx.clearRect(0, 0, w, h);
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          if (p.y < 0 || p.y > h) p.vy *= -1;
+
+          // Gentle attraction toward cursor
+          const dxp = pointer.x - p.x;
+          const dyp = pointer.y - p.y;
+          const distP = Math.hypot(dxp, dyp);
+          if (distP < 140 && distP > 1) {
+            p.x += dxp * 0.008;
+            p.y += dyp * 0.008;
+          }
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.globalAlpha = 0.65;
+          ctx.fill();
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const q = particles[j];
+            const dist = Math.hypot(p.x - q.x, p.y - q.y);
+            if (dist < 130) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(q.x, q.y);
+              ctx.strokeStyle = p.color;
+              ctx.globalAlpha = (1 - dist / 130) * 0.22;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(tickParticles);
+      }
+      tickParticles();
+    }
+
+    // --- 11. Hero Stats Smooth Count-Up Animation ---
+    document.querySelectorAll('.stat-val').forEach((el) => {
+      const raw = el.textContent.trim();
+      const match = raw.match(/^([\d.]+)(.*)$/);
+      if (!match) return;
+      const target = parseFloat(match[1]);
+      const suffix = match[2] || '';
+      const isDecimal = match[1].includes('.');
+      const start = performance.now();
+      const duration = 1200;
+
+      function stepCount(now) {
+        const progress = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const val = target * eased;
+        el.textContent = (isDecimal ? val.toFixed(2) : Math.round(val)) + suffix;
+        if (progress < 1) requestAnimationFrame(stepCount);
+      }
+      requestAnimationFrame(stepCount);
+    });
   }
 })();
