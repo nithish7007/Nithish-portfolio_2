@@ -39,8 +39,8 @@
 | **01** | **ATS Resume Score Checker** | `Java` · `Spring Boot` · `REST APIs` · `Python / NLP` · `Transformers` | AI-powered PDF resume parser & Transformer semantic match scorer → [Live App](https://ats-resume-checker-flax.vercel.app/) |
 | **02** | **Emdee Store (Ember Store)** | `React 19` · `TypeScript` · `Express` · `SQLite` · `Vercel` | Full-stack packaging solutions storefront → [Live Store](https://emdee-store.vercel.app/) · [GitHub](https://github.com/nithish7007/emdeestore.git) |
 | **03** | **Jarvis / Habitat — Smart Track App** | `Kotlin` · `Habit Tracker` · `Step Counter` · `Goals` | Daily lifestyle & productivity tracking app → [GitHub](https://github.com/nithish7007/Habitat.git) |
-| **04** | **Hotel Bheema** | `Java Full Stack` · `Spring Boot` · `MERN Stack` · `MySQL / MongoDB` | Restaurant ordering & e-commerce platform serving 100+ customers/day → [Live Site](https://hotelbheema.one.com) |
-| **05** | **ScamShield** | `JavaScript` · `Node.js` · `MongoDB` | Cybersecurity verifier for suspicious phone numbers, emails & URLs → [Live App](https://scamshield.com) |
+| **04** | **Hotel Bheema** | `Java Full Stack` · `Spring Boot` · `MERN Stack` · `MySQL / MongoDB` | Restaurant ordering & e-commerce platform serving 100+ customers/day → [Live Site](https://bheema1.vercel.app/) |
+| **05** | **ScamShield** | `JavaScript` · `Node.js` · `MongoDB` | Cybersecurity verifier for suspicious phone numbers, emails & URLs → [Live App](https://scam-shield-virid.vercel.app/) |
 
 ---
 
